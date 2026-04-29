@@ -1,0 +1,38 @@
+# ============================================================
+# Surgical Assistant — LangChain version — Windows 11 / RTX 3090
+# ============================================================
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ---- Core --------------------------------------------------
+rich>=13.7
+
+# ---- PDF extraction ----------------------------------------
+pdfminer.six>=20221105
+pdfplumber>=0.10.0
+
+# poppler-utils (pdftotext + pdftoppm) — Windows install:
+#   winget install -e --id oschwartz10612.Poppler
+#   Verify: pdftotext --version
+
+# ---- Local LLM (Ollama) ------------------------------------
+# Install: https://ollama.com/download/windows
+# Then:
+#   ollama pull mistral-nemo:12b-instruct-2407-q4_K_M
+#   ollama pull llava:13b-v1.6-vicuna-q4_K_M
+#   ollama pull nomic-embed-text
+ollama>=0.1.8
+
+# ---- LangChain ---------------------------------------------
+langchain>=1.0.0
+langchain-ollama>=0.3.0
+
+# ---- Vector database ---------------------------------------
+chromadb>=0.4.0
+
+# ---- Video ingestion ---------------------------------------
+# ffmpeg: winget install -e --id Gyan.FFmpeg
+faster-whisper>=1.0.0
+
+# ---- Document formats --------------------------------------
+python-docx>=1.1
